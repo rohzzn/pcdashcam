@@ -16,7 +16,7 @@ Windows may warn you that it does not know this file, because the file has no pa
 
 ### Linux
 
-7 to 9 MB:
+6 to 9 MB:
 
 | | Intel and AMD | ARM |
 |---|---|---|
