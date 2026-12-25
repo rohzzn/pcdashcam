@@ -38,7 +38,7 @@ curl -fsSL https://github.com/rohzzn/pcdashcam/releases/latest/download/install.
 - **Network:** how much internet each app used, and every connection with its company and city.
 - **Startup:** what starts by itself, and how much work that is.
 - **Crashes:** what crashed, and which part failed.
-- **Privacy:** who uses the camera and the microphone, live.
+- **Privacy:** who uses the camera and the microphone, live. The icon by the clock shows it too.
 
 In the background it takes about 10 MB of memory and 0.1% of the processor, measured over three days on one Windows PC with 8 cores.
 
@@ -53,6 +53,7 @@ Once a day it asks GitHub for a new version, until you turn that off. It looks u
 - This version is new. If something looks wrong, please [report it](https://github.com/rohzzn/pcdashcam/issues).
 - On GNOME, sign out once after the first start. From then on it knows which app is in front.
 - Blocking the internet works for Flatpak and Snap apps.
+- GNOME has no place for icons by the clock unless you add one. Ubuntu comes with it.
 
 ## Remove it
 
