@@ -10,7 +10,7 @@
 
 ### Windows
 
-[**PCDashcam.exe**](https://github.com/rohzzn/pcdashcam/releases/latest/download/PCDashcam.exe), 8 MB, for Windows 10 and 11. Open it and press Start.
+[**PCDashcam.exe**](https://github.com/rohzzn/pcdashcam/releases/latest/download/PCDashcam.exe), 10 MB, for Windows 10 and 11. Open it and press Start.
 
 Windows may warn you that it does not know this file, because the file has no paid signature. To be sure you have the real one, compare the output of `Get-FileHash PCDashcam.exe` with [SHA256SUMS.txt](https://github.com/rohzzn/pcdashcam/releases/latest/download/SHA256SUMS.txt).
 
@@ -39,14 +39,31 @@ curl -fsSL https://github.com/rohzzn/pcdashcam/releases/latest/download/install.
 - **Startup:** what starts by itself, and how much work that is.
 - **Crashes:** what crashed, and which part failed.
 - **Privacy:** who uses the camera and the microphone, live. The icon by the clock shows it too.
+- **Tools:** changes Windows itself, see below. Only on Windows.
 
 In the background it takes about 10 MB of memory and 0.1% of the processor, measured over three days on one Windows PC with 8 cores.
+
+## Tools
+
+Only on Windows:
+
+<img src="pics/tools.png" alt="The Tools page: five apps are ticked, and a button installs them.">
+
+- **Apps:** install, update and remove programs, with more than 240 to pick from, through WinGet.
+- **Built-in:** remove apps that came with Windows, and get most of them back.
+- **Tweaks:** about 50 settings, such as no ads, no widgets, no AI, dark mode and DNS servers.
+- **Repair:** reset Windows Update or the network, repair Windows' files, and turn Windows features on or off.
+- **Updates:** all of them, or paused for five weeks. On Pro, Education and Enterprise also security updates only, or none.
+
+Nothing changes until you click it. Every setting can be undone, and Windows makes a restore point ahead of the bigger ones. When you uninstall PC Dashcam, it offers to undo what Tools changed.
+
+The lists of apps are from [WinUtil](https://github.com/ChrisTitusTech/winutil) by Chris Titus Tech.
 
 ## What it never records
 
 Your screen, what you type, your files, the titles of your windows and the web pages you visit. What it does record stays on your PC. There is no account, no advertising and no tracking.
 
-Once a day it asks GitHub for a new version, until you turn that off. It looks up names and places of servers only after you turn that on.
+Once a day it asks GitHub for a new version, until you turn that off. It looks up names and places of servers only after you turn that on. When you open the list of apps in Tools, WinGet asks Microsoft which versions there are.
 
 ## Good to know on Linux
 
@@ -66,4 +83,4 @@ A Linux package leaves your recording where it is. Delete it in the app first, u
 
 Open an [issue](https://github.com/rohzzn/pcdashcam/issues). This project holds the downloads, not the source code.
 
-PC Dashcam is free. What it is built with is in [LICENSES.txt](https://github.com/rohzzn/pcdashcam/releases/latest/download/LICENSES.txt). The day in the picture is made up. Names and logos belong to their owners.
+PC Dashcam is free. What it is built with is in [LICENSES.txt](https://github.com/rohzzn/pcdashcam/releases/latest/download/LICENSES.txt). The day in the pictures is made up. Names and logos belong to their owners.
