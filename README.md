@@ -3,6 +3,7 @@
   <h1>PC Dashcam</h1>
   <p><b>A dashcam for your PC.</b><br>It notes what every app does, all day long. Go back to any minute and see what happened.</p>
   <p><a href="https://github.com/rohzzn/pcdashcam/releases/latest/download/PCDashcam.exe"><b>Download for Windows</b></a> &nbsp;&nbsp;&nbsp; <a href="#linux"><b>Download for Linux</b></a></p>
+  <p><a href="https://buymeacoffee.com/rohzzn"><img src="https://raw.githubusercontent.com/rohzzn/.github/main/coffee.gif" width="262" alt="Buy me a coffee"></a></p>
   <img src="pics/timeline.png" alt="The Timeline page: at 14:40 the PC slowed down because OneDrive kept the disk busy, while Word was in front.">
 </div>
 
